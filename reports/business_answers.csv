@@ -1,0 +1,13 @@
+Question,Answer,Query / Calculation
+1,"316,981",Count cleaned delivered orders.
+2,See city ranking below,SUM(delivered GMV) + SUM(linked refund GMV) by city.
+3,16.89%,Night orders / all delivered orders since launch * 100.
+4,Night Rs. 475.08; Day Rs. 575.30,AVG(GMV) by night and day.
+5,Night 80.31%; Day 66.58%,Delivered within promised minutes / orders * 100.
+6,Night Rs. -21.52; Day Rs. 97.17,"Net revenue minus rider, packaging and night store costs."
+7,Hyderabad (Rs. -52.14),City-wise night contribution margin per order.
+8,85.72%,Repeat night customers / all night customers * 100.
+9,Night 2.72%; Day 1.81%,Refunded GMV / delivered GMV by period * 100.
+10,"3,702",Repeated order ID rows after the first occurrence.
+11,"102,224",Raw timestamps ending in Z or explicit UTC +00:00.
+12,Free: 0.7467; Control: 0.6501; Lift: 14.85%,Night orders per assigned user and percentage lift.
